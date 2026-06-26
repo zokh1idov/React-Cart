@@ -1,0 +1,117 @@
+nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.input {
+  width: 450px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 30px;
+  background: #f0f0f0;
+}
+nav {
+  padding: 20px 0;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-wrapper ul li {
+  cursor: pointer;
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-wrapper ul li:hover {
+  color: #555;
+}
+
+.nav-wrapper ul li::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: black;
+  transition: 0.3s;
+  transform: translateX(-50%);
+}
+
+.nav-wrapper ul li:hover::after {
+  width: 100%;
+}
+
+.nav-wrapper input {
+  width: 450px;
+  padding: 12px 20px;
+  border: 2px solid transparent;
+  border-radius: 30px;
+  background: #f1f1f1;
+  transition: 0.3s;
+}
+
+.nav-wrapper input:focus {
+  outline: none;
+  border-color: black;
+  background: white;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+}
+
+.icons {
+  display: flex;
+  gap: 15px;
+}
+
+.icons span {
+  cursor: pointer;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.icons span:hover {
+  transform: translateY(-3px) scale(1.15);
+}
+
+.icons {
+  display: flex;
+  gap: 15px;
+  font-size: 22px;
+}
